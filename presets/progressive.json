@@ -1,0 +1,38 @@
+{
+  "name": "Progressive / Nocturnal",
+  "desc": "Editorial nocturno: obsidiana cálida, acento ámbar de atardecer, líneas finas y foto sobria.",
+  "theme": {
+    "accent": "#d0904e",
+    "bg": "#0b0908",
+    "surface": "#151211",
+    "text": "#ece5da",
+    "font": "progressive",
+    "sizeTitle": 1,
+    "sizeText": 1,
+    "style": {
+      "radius": "2px",
+      "gridOpacity": "0%",
+      "gridSize": "96px",
+      "noise": ".03",
+      "plus": "",
+      "corners": "0",
+      "bracketOpen": "",
+      "bracketClose": "",
+      "tagOpen": "0",
+      "tagMid": " — ",
+      "tagClose": "",
+      "tagDisplay": "none",
+      "labelsDisplay": "none",
+      "playerPad": "0px",
+      "photoFilter": "saturate(.88) contrast(1.06) brightness(.96)",
+      "photoHover": "none",
+      "titleWeight": "700",
+      "titleCase": "uppercase",
+      "titleTrack": "-0.01em",
+      "glow": "0%",
+      "lineOpacity": "10%",
+      "mutedOpacity": "57%",
+      "space": "1.1"
+    }
+  }
+}

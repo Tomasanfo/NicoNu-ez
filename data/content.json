@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Nicolás Núñez | Press Kit"
+  },
+  "hero": {
+    "name1": "Nicolás",
+    "name2": "Núñez",
+    "tag": "DJ & Productor · Progressive House",
+    "lead": "Sonido profundo, oscuro y envolvente: bajos contundentes, grooves hipnóticos y viajes sonoros cargados de energía y emoción.",
+    "btn1": "Escuchar",
+    "btn2": "Booking",
+    "photo": {
+      "src": "assets/hero.png",
+      "alt": "Nicolás Núñez, DJ y productor de Progressive House, entre humo azul",
+      "pos": 10
+    }
+  },
+  "bio": {
+    "kicker": "Bio",
+    "title": "Bio",
+    "paragraphs": [
+      "Nicolás Núñez es DJ y productor argentino de Progressive House, con base en General Roca, Río Negro. Su sonido es profundo, oscuro y envolvente: bajos contundentes, grooves hipnóticos y atmósferas que construyen viajes sonoros cargados de energía, elegancia y emoción.",
+      "Su propuesta busca generar una conexión constante con la pista de baile, combinando identidad sonora, sensibilidad musical y una narrativa que trasciende géneros y momentos de la noche.",
+      "Se presentó en fiestas y eventos como Vision, After Oficial Vision, 420, Frequency, Twelve y Bass & Melodies. Sus producciones fueron seleccionadas y reproducidas en presentaciones de Yotto y Simon Vuarambon."
+    ],
+    "photo": {
+      "src": "",
+      "alt": "Nicolás Núñez",
+      "pos": 50
+    },
+    "facts": [
+      {
+        "k": "Género",
+        "v": "Progressive House"
+      },
+      {
+        "k": "Base",
+        "v": "General Roca, Río Negro, Argentina"
+      },
+      {
+        "k": "Rol",
+        "v": "DJ & Productor"
+      },
+      {
+        "k": "Support",
+        "v": "Yotto · Simon Vuarambon"
+      }
+    ],
+    "productorasTitle": "Support internacional",
+    "productoras": [
+      "Yotto",
+      "Simon Vuarambon"
+    ],
+    "lineupTitle": "Live / Escena",
+    "lineup": [
+      "Vision",
+      "After Oficial Vision",
+      "420",
+      "Frequency",
+      "Twelve",
+      "Bass & Melodies"
+    ],
+    "plazas": []
+  },
+  "soundcloud": {
+    "kicker": "Audio",
+    "title": "Audio",
+    "sub": "Sets y producciones propias.",
+    "url": "",
+    "cardTitle": "SoundCloud",
+    "cardText": "Todos los sets y lanzamientos en un solo lugar.",
+    "btn": "Abrir perfil",
+    "items": []
+  },
+  "videos": {
+    "kicker": "Live",
+    "title": "Live",
+    "sub": "Clips y registros de sus presentaciones.",
+    "items": []
+  },
+  "canales": {
+    "kicker": "Canales",
+    "title": "Canales",
+    "sub": "Escuchá a Nicolás Núñez donde quieras.",
+    "cardText": "Plataformas",
+    "items": [
+      {
+        "nombre": "Spotify",
+        "link": ""
+      },
+      {
+        "nombre": "SoundCloud",
+        "link": ""
+      },
+      {
+        "nombre": "YouTube",
+        "link": ""
+      }
+    ]
+  },
+  "fotos": {
+    "kicker": "Press",
+    "title": "Press",
+    "sub": "Bio, fotos en alta y datos para prensa.",
+    "bioCorta": "Nicolás Núñez (General Roca, Río Negro) es DJ y productor argentino de Progressive House. Su sonido profundo, oscuro y envolvente combina bajos contundentes y grooves hipnóticos. Sus producciones fueron reproducidas en presentaciones de Yotto y Simon Vuarambon.",
+    "items": []
+  },
+  "contacto": {
+    "kicker": "Booking",
+    "title": "Booking",
+    "sub": "Fechas, colaboraciones y prensa.",
+    "email": "",
+    "whatsapp": "",
+    "btnMail": "Escribir por mail",
+    "instagram": "",
+    "instagramLabel": "Instagram",
+    "btnSc": "SoundCloud"
+  },
+  "footer": "© 2026 Nicolás Núñez.",
+  "ui": {
+    "strip": "NICOLÁS NÚÑEZ // PROGRESSIVE HOUSE",
+    "loc": "GENERAL ROCA, RÍO NEGRO · ARGENTINA",
+    "plazasTitle": "Plazas",
+    "email": "Email",
+    "instagram": "Instagram",
+    "soundcloud": "SoundCloud",
+    "copyShort": "Copiar bio corta",
+    "copyFull": "Copiar bio completa",
+    "zip": "Bajar todo (.zip)",
+    "menu": "[MENU / INFO]",
+    "listen": "ESCUCHAR ↗",
+    "soon": "PRONTO",
+    "dl": "[ DESCARGAR HD ↓ ]",
+    "club": "Club",
+    "festival": "Festival",
+    "private": "Privado",
+    "clubText": "una fecha en club",
+    "festivalText": "una fecha en festival",
+    "privateText": "un evento privado",
+    "date": "Fecha",
+    "place": "Lugar",
+    "message": "Mensaje",
+    "template": "Hola, quería consultar disponibilidad para {tipo}{fecha}{lugar}. ¿Me pasás cachet y condiciones? Gracias.",
+    "whatsappBtn": "WhatsApp",
+    "copyEmail": "Copiar email",
+    "tag": "EPK",
+    "sheet": "TECH SPEC SHEET",
+    "stream": "[AUDIO_STREAM]",
+    "clip": "CLIP",
+    "plate": "PLATE",
+    "msg": {
+      "noAudio": "Todavía no hay audio",
+      "loading": "Cargando audio…",
+      "noTrackAudio": "Este tema todavía no tiene audio",
+      "audioFail": "No se pudo cargar el audio. Tocá play para reintentar.",
+      "copied": "Copiado",
+      "copiedBtn": "COPIADO ✓",
+      "copyFail": "No se pudo copiar",
+      "zipBusy": "ARMANDO…",
+      "zipFail": "No se pudo armar el .zip",
+      "noLink": "Todavía no hay un link cargado",
+      "loadFail": "No se pudo mostrar el contenido. Probá recargar en unos minutos.",
+      "play": "Play",
+      "volume": "Volumen",
+      "on": "el",
+      "in": "en",
+      "subject": "Booking"
+    }
+  },
+  "theme": {
+    "accent": "#d0904e",
+    "bg": "#0b0908",
+    "surface": "#151211",
+    "text": "#ece5da",
+    "font": "progressive",
+    "saved": [],
+    "sizeTitle": 1,
+    "sizeText": 1,
+    "style": {
+      "radius": "2px",
+      "gridOpacity": "0%",
+      "gridSize": "96px",
+      "noise": ".03",
+      "plus": "",
+      "corners": "0",
+      "bracketOpen": "",
+      "bracketClose": "",
+      "tagOpen": "0",
+      "tagMid": " — ",
+      "tagClose": "",
+      "tagDisplay": "none",
+      "labelsDisplay": "none",
+      "playerPad": "0px",
+      "photoFilter": "saturate(.88) contrast(1.06) brightness(.96)",
+      "photoHover": "none",
+      "titleWeight": "700",
+      "titleCase": "uppercase",
+      "titleTrack": "-0.01em",
+      "glow": "0%",
+      "lineOpacity": "10%",
+      "mutedOpacity": "57%",
+      "space": "1.1"
+    },
+    "preset": "progressive"
+  }
+}
