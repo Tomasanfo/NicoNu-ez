@@ -70,7 +70,13 @@
     "cardTitle": "SoundCloud",
     "cardText": "Todos los sets y lanzamientos en un solo lugar.",
     "btn": "Abrir perfil",
-    "items": []
+    "items": [
+      {
+        "title": "E0E(Nicolas Nuñez unnoficil remix)- Eitan Reiter",
+        "url": "https://soundcloud.com/naconu/e0e-nicolas-nun-ez-remix?si=ce61f630d84740769fcd2c1212aa7f5e&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
+        "meta": ""
+      }
+    ]
   },
   "videos": {
     "kicker": "Live",
