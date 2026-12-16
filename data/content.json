@@ -10,9 +10,9 @@
     "btn1": "Escuchar",
     "btn2": "Booking",
     "photo": {
-      "src": "assets/hero.png",
+      "src": "assets/hero-1797445102612.jpg",
       "alt": "Nicolás Núñez, DJ y productor de Progressive House, entre humo azul",
-      "pos": 10
+      "pos": 16
     }
   },
   "bio": {
@@ -24,9 +24,9 @@
       "Se presentó en fiestas y eventos como Vision, After Oficial Vision, 420, Frequency, Twelve y Bass & Melodies. Sus producciones fueron seleccionadas y reproducidas en presentaciones de Yotto y Simon Vuarambon."
     ],
     "photo": {
-      "src": "",
+      "src": "assets/bio-1797445192114.jpg",
       "alt": "Nicolás Núñez",
-      "pos": 50
+      "pos": 100
     },
     "facts": [
       {
@@ -66,7 +66,7 @@
     "kicker": "Audio",
     "title": "Audio",
     "sub": "Sets y producciones propias.",
-    "url": "",
+    "url": "https://on.soundcloud.com/OdMT3421tlV9LUfnYD",
     "cardTitle": "SoundCloud",
     "cardText": "Todos los sets y lanzamientos en un solo lugar.",
     "btn": "Abrir perfil",
@@ -103,7 +103,23 @@
     "title": "Press",
     "sub": "Bio, fotos en alta y datos para prensa.",
     "bioCorta": "Nicolás Núñez (General Roca, Río Negro) es DJ y productor argentino de Progressive House. Su sonido profundo, oscuro y envolvente combina bajos contundentes y grooves hipnóticos. Sus producciones fueron reproducidas en presentaciones de Yotto y Simon Vuarambon.",
-    "items": []
+    "items": [
+      {
+        "src": "assets/g-1797445246760.jpg",
+        "alt": "Nicolás Núñez en cabina",
+        "pos": 50
+      },
+      {
+        "src": "assets/g-1797445227005.jpg",
+        "alt": "Nicolás Núñez en cabina",
+        "pos": 42
+      },
+      {
+        "src": "assets/g-1797445261601.jpg",
+        "alt": "Nicolás Núñez en cabina",
+        "pos": 100
+      }
+    ]
   },
   "contacto": {
     "kicker": "Booking",
@@ -168,13 +184,13 @@
     }
   },
   "theme": {
-    "accent": "#d0904e",
-    "bg": "#0b0908",
-    "surface": "#151211",
-    "text": "#ece5da",
-    "font": "progressive",
+    "accent": "#ffffff",
+    "bg": "#08080a",
+    "surface": "#101014",
+    "text": "#ededeb",
+    "font": "indie",
     "saved": [],
-    "sizeTitle": 1,
+    "sizeTitle": 1.35,
     "sizeText": 1,
     "style": {
       "radius": "2px",
